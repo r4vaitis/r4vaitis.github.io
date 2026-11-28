@@ -1,0 +1,33 @@
+body { font-family: Verdana, Geneva, sans-serif; color: #25332e; background: #edf2ef; }
+h1 { font-size: 42px; font-weight: 800; color: #154d3b; letter-spacing: -1px; }
+h2 { font-size: 29px; font-weight: 700; color: #205a47; }
+h3 { font-size: 19px; font-weight: 700; color: #27604e; }
+h4 { font-size: 17px; color: #315d50; } h5 { font-size: 15px; color: #315d50; } h6 { font-size: 13px; color: #315d50; }
+p { font-size: 15px; line-height: 1.8; margin: 12px 0; }
+button { background: #205a47; border: 2px solid #205a47; border-radius: 24px; padding: 12px 25px; font-weight: bold; transition: background .2s, transform .2s; }
+button:hover { background: #163f32; border-color: #163f32; }
+button:active { background: #102d24; transform: scale(.97); }
+main a, footer a { color: #14573d; text-decoration: underline; text-underline-offset: 4px; }
+main a:hover, footer a:hover { color: #102d24; }
+#about, #resume, #portfolio { margin: 36px 0; padding: 34px; }
+section { border-radius: 18px; box-shadow: 0 5px 18px #163f3212; }
+.block { border: 1px solid #c7d9d0; border-radius: 12px; padding: 20px; box-shadow: 0 3px 10px #163f320d; }
+header { background: #12392e; padding: 22px 24px; box-shadow: 0 4px 14px #102d2430; }
+nav { gap: 24px; padding: 8px 12px; border-radius: 10px; background: #205a47; }
+nav a { color: #fff; }
+progress { height: 22px; border: 1px solid #9db8a9; border-radius: 12px; overflow: hidden; background: #dce8e1; accent-color: #387c5d; }
+progress::-webkit-progress-bar { background: #dce8e1; border-radius: 12px; }
+progress::-webkit-progress-value { background: #387c5d; border-radius: 12px; }
+progress::-moz-progress-bar { background: #387c5d; border-radius: 12px; }
+.tools-list, .steps-list { list-style: none; padding-left: 0; }
+.tools-list > li, .steps-list > li { position: relative; padding-left: 38px; margin: 12px 0; }
+.tools-list > li::before { content: "✓"; position: absolute; left: 8px; color: #205a47; font-weight: bold; }
+.tools-list ul { list-style: square; padding-left: 22px; margin-top: 8px; color: #48665a; font-size: 14px; }
+.steps-list { counter-reset: step; }
+.steps-list > li { counter-increment: step; }
+.steps-list > li::before { content: counter(step); position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 26px; height: 26px; background: #205a47; color: white; border-radius: 50%; font-weight: bold; }
+#services th, #services td { text-align: center; padding: 14px; border: 1px solid #c7d9d0; }
+#services thead th { background: #205a47; color: white; }
+#services tbody tr:nth-child(even) { background: #edf4ef; }
+#services tbody tr:hover { background: #d7e9dd; }
+@media (max-width: 650px) { h1 { font-size: 32px; } #about, #resume, #portfolio { padding: 20px; margin: 22px 0; } nav { gap: 12px; } }
