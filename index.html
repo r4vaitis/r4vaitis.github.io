@@ -21,7 +21,7 @@
     </nav>
   </header>
   <main>
-         <section id="home" class="hero">
+    <section id="home" class="hero">
       <div>
         <p>Asmeninis CV</p>
         <h1>Tomas Ravaitis</h1>
@@ -50,15 +50,74 @@
     </section>
     <section id="resume">
       <h2>Patirtis</h2>
-      <div class="block"><h3>VILNIUS TECH</h3><p>Dirbtinio intelekto sistemų studijos.</p></div>
+      <div class="grid">
+        <article class="block"><h3>VILNIUS TECH</h3><p>Dirbtinio intelekto sistemų studijos.</p><p>Programavimas, matematika ir elektronika.</p></article>
+        <article class="block"><h3>MATLAB laboratoriniai darbai</h3><p>Funkcijų grafikų braižymas, matricų ir signalų analizė.</p></article>
+        <article class="block"><h3>C++ ir SQL praktiniai darbai</h3><p>Duomenų struktūrų kūrimas ir duomenų bazių užklausos.</p></article>
+      </div>
     </section>
     <section id="portfolio">
       <h2>Atlikti darbai</h2>
-      <div class="block"><p>Studijų metu atlieku MATLAB, C++ ir SQL praktines užduotis.</p></div>
+      <p>MATLAB 3 laboratorinio darbo grafikų pavyzdžiai.</p>
+      <div class="grid">
+        <figure class="block"><img src="assets/img/ld3_1.png" alt="Funkcijos tan(sin(x)) ir sin(tan(x)) sumos grafikas" width="800" height="550"><figcaption><h3>Funkcijos grafikas</h3><p>Trigonometrinės funkcijos reikšmės atvaizduotos dvimatėje koordinačių sistemoje.</p></figcaption></figure>
+        <figure class="block"><img src="assets/img/ld3_2.png" alt="Eksponentės ir sinuso grafikai su dviem y ašimis" width="800" height="550"><figcaption><h3>Skirtingos y ašių skalės</h3><p>Eksponentinė funkcija pavaizduota logaritminėje, o sinusas tiesinėje skalėje.</p></figcaption></figure>
+        <figure class="block"><img src="assets/img/ld3_3.png" alt="Matricos ploto diagrama ir tinklinis paviršius" width="800" height="550"><figcaption><h3>Matricos vizualizavimas</h3><p>Ta pati 6 × 4 matrica vaizduojama ploto diagrama ir tinkliniu paviršiumi.</p></figcaption></figure>
+      </div>
     </section>
     <section id="services">
       <h2>Paslaugos</h2>
-      <div class="block"><p>Programavimo ir duomenų analizės sprendimų kūrimas.</p></div>
+      <div class="block">
+        <h3>Paslaugų kainos</h3>
+        <p>Pavyzdinės paslaugos ir kainos.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Paslauga</th><th scope="col">Aprašymas</th><th scope="col">Kaina</th></tr></thead>
+            <tbody>
+              <tr><td>Tinklalapių kūrimas</td><td>Asmeninio CV svetainės kūrimas</td><td>100 Eur</td></tr>
+              <tr><td>Duomenų analizė</td><td>Duomenų apdorojimas ir grafikų sudarymas</td><td>80 Eur</td></tr>
+              <tr><td>Programavimas</td><td>Nedidelių programų kūrimas</td><td>60 Eur</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="grid">
+        <div class="block">
+          <h3>Naudojamos technologijos</h3>
+          <ul class="tools-list">
+            <li>Tinklalapių kūrimas
+              <ul><li>HTML</li><li>CSS</li></ul>
+            </li>
+            <li>MATLAB</li>
+            <li>C++</li>
+          </ul>
+        </div>
+        <div class="block">
+          <h3>Tinklalapio kūrimo etapai</h3>
+          <ol class="steps-list">
+            <li>Reikalavimų ir turinio planavimas</li>
+            <li>HTML struktūros kūrimas</li>
+            <li>CSS stilių pritaikymas</li>
+            <li>Svetainės testavimas</li>
+          </ol>
+        </div>
+      </div>
+      <div class="block">
+        <h3>Programavimo vaizdo įrašas</h3>
+        <video controls preload="metadata" width="640" height="360">
+          <source src="assets/media/keyboard.mp4" type="video/mp4">
+          Jūsų naršyklė nepalaiko vaizdo įrašų.
+        </video>
+        <p>Šaltinis: <a href="https://www.pexels.com/video/person-is-typing-using-computer-keyboard-7534244/">Pexels</a></p>
+        <h3>YouTube vaizdo įrašas</h3>
+        <iframe src="https://www.youtube.com/embed/BoUVIhtqjAw" title="YouTube vaizdo įrašas" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+        <h3>Laikrodžio tiksėjimas</h3>
+        <audio controls preload="metadata">
+          <source src="assets/media/clock.mp3" type="audio/mpeg">
+          Jūsų naršyklė nepalaiko garso įrašų.
+        </audio>
+        <p>Šaltinis: <a href="https://pixabay.com/sound-effects/quartz-clock-ticking-one-minute-253102/">Pixabay</a></p>
+      </div>
     </section>
   </main>
   <footer>
