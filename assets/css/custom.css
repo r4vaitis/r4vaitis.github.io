@@ -1,24 +1,31 @@
+/* LD9 – privaloma užduotis */
+/* 2. Tipografija */
 body { font-family: Verdana, Geneva, sans-serif; color: #25332e; background: #edf2ef; }
 h1 { font-size: 42px; font-weight: 800; color: #154d3b; letter-spacing: -1px; }
 h2 { font-size: 29px; font-weight: 700; color: #205a47; }
 h3 { font-size: 19px; font-weight: 700; color: #27604e; }
 h4 { font-size: 17px; color: #315d50; } h5 { font-size: 15px; color: #315d50; } h6 { font-size: 13px; color: #315d50; }
 p { font-size: 15px; line-height: 1.8; margin: 12px 0; }
+/* 3. Mygtukai ir nuorodos */
 button { background: #205a47; border: 2px solid #205a47; border-radius: 24px; padding: 12px 25px; font-weight: bold; transition: background .2s, transform .2s; }
 button:hover { background: #163f32; border-color: #163f32; }
 button:active { background: #102d24; transform: scale(.97); }
 main a, footer a { color: #14573d; text-decoration: underline; text-underline-offset: 4px; }
 main a:hover, footer a:hover { color: #102d24; }
+/* 4. Tarpai ir turinio blokai */
 #about, #resume, #portfolio { margin: 36px 0; padding: 34px; }
 section { border-radius: 18px; box-shadow: 0 5px 18px #163f3212; }
 .block { border: 1px solid #c7d9d0; border-radius: 12px; padding: 20px; box-shadow: 0 3px 10px #163f320d; }
-header { background: #12392e; padding: 22px 24px; box-shadow: 0 4px 14px #102d2430; }
-nav { gap: 24px; padding: 8px 12px; border-radius: 10px; background: #205a47; }
-nav a { color: #fff; }
+/* 5a. Navigacija – fonas, padding, radius, shadow, gap */
+.unused-header { background: #12392e; padding: 22px 24px; box-shadow: 0 4px 14px #102d2430; }
+.unused-nav { gap: 24px; padding: 8px 12px; border-radius: 10px; background: #205a47; }
+.unused-nav a { color: #fff; }
+/* 5b. Progreso juosta – aukštis, kraštinės, užapvalinimas, fonas */
 progress { height: 22px; border: 1px solid #9db8a9; border-radius: 12px; overflow: hidden; background: #dce8e1; accent-color: #387c5d; }
 progress::-webkit-progress-bar { background: #dce8e1; border-radius: 12px; }
 progress::-webkit-progress-value { background: #387c5d; border-radius: 12px; }
 progress::-moz-progress-bar { background: #387c5d; border-radius: 12px; }
+/* LD9 – papildoma užduotis: sąrašai */
 .tools-list, .steps-list { list-style: none; padding-left: 0; }
 .tools-list > li, .steps-list > li { position: relative; padding-left: 38px; margin: 12px 0; }
 .tools-list > li::before { content: "✓"; position: absolute; left: 8px; color: #205a47; font-weight: bold; }
@@ -26,8 +33,57 @@ progress::-moz-progress-bar { background: #387c5d; border-radius: 12px; }
 .steps-list { counter-reset: step; }
 .steps-list > li { counter-increment: step; }
 .steps-list > li::before { content: counter(step); position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 26px; height: 26px; background: #205a47; color: white; border-radius: 50%; font-weight: bold; }
+/* Lentelė: antraštė, zebra, hover, padding ir lygiavimas */
 #services th, #services td { text-align: center; padding: 14px; border: 1px solid #c7d9d0; }
 #services thead th { background: #205a47; color: white; }
 #services tbody tr:nth-child(even) { background: #edf4ef; }
 #services tbody tr:hover { background: #d7e9dd; }
-@media (max-width: 650px) { h1 { font-size: 32px; } #about, #resume, #portfolio { padding: 20px; margin: 22px 0; } nav { gap: 12px; } }
+@media (max-width: 650px) { h1 { font-size: 32px; } #about, #resume, #portfolio { padding: 20px; margin: 22px 0; } .unused-nav { gap: 12px; } }
+
+/* LD10: antraščių ornamentai ir krovimo indikatorius */
+.lab-title::before, .lab-title::after {
+  content: ""; display: inline-block; vertical-align: middle;
+  width: .32em; height: .32em; margin: 0 .45em;
+  background: #368065; animation: ornament 4s ease-in-out infinite;
+}
+.lab-title::after { animation-delay: -2s; }
+@keyframes ornament {
+  0%, 100% { transform: rotate(0deg); opacity: .5; }
+  30% { transform: rotate(45deg); opacity: 1; }
+  60% { transform: rotate(90deg); opacity: .7; }
+}
+.spinner { display: block; width: 26px; height: 26px; border: 3px solid #c6dbcd;
+  border-top-color: #205a47; border-radius: 50%; animation: spin 1.3s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Papildoma: judantis fonas ir dvi figūros */
+#services { background: linear-gradient(110deg,#f7fcf9,#d4e9dc,#ecf2df);
+  background-size: 240% 100%; animation: gradientShift 9s ease-in-out infinite alternate; }
+#services .block { background: #ffffffeb; }
+@keyframes gradientShift { to { background-position: 100% 50%; } }
+.shapes { display: flex; align-items: center; gap: 18px; height: 40px; padding-left: 12px; }
+.shapes i { width: 18px; height: 18px; background: #388267; border-radius: 50%;
+  animation: floatShape 3s ease-in-out infinite alternate; }
+.shapes i + i { border-radius: 0; background: #ad873f; animation-delay: -1.5s; }
+@keyframes floatShape { to { transform: translateY(-6px) rotate(90deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .shapes i, .spinner, #services, .lab-title::before, .lab-title::after { animation: none; }
+}
+
+:root { --background-color:#f6faf8; --default-color:#243c32; --heading-color:#184634; --surface-color:white; --accent-color:#287453; --nav-hover-color:#89d9b7; }
+.header.light-background { --background-color:#163c30; }
+.header .navmenu a { font-size:15px; }
+.header .cv-brand {color:white;font-weight:700;white-space:nowrap;margin-right:1rem}
+#about,#resume,#portfolio {margin:0;padding:48px 0}
+.lab-title {margin:0 0 1rem}
+.grid,#board {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1rem}
+.block {background:white;margin:1rem 0;color:#25332e}
+.block img,video,iframe {max-width:100%;height:auto}
+iframe {width:640px;aspect-ratio:16/9}
+.table-wrap {overflow-x:auto} table {width:100%;border-collapse:collapse}
+button {color:white} .footer {--background-color:#e3efe8}
+#board article {padding:.8rem 0;border-top:1px solid #ceded5}
+#board select {display:block;margin-top:.4rem;width:100%}
+#awards {padding:0;list-style:none} #awards li {margin:.4rem 0;border-left:4px solid #aeb9b3;padding:.5rem .85rem;background:#edf0ee;color:#4b5750}
+#awards .earned {border-color:#267451;background:#d9f3e5;color:#134c34}
+#awards span {font-weight:bold} #avatar {float:right;width:84px} progress {width:100%}
