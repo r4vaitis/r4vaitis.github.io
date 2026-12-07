@@ -70,6 +70,16 @@ progress::-moz-progress-bar { background: #387c5d; border-radius: 12px; }
   .shapes i, .spinner, #services, .lab-title::before, .lab-title::after { animation: none; }
 }
 
+/* LD11: kontaktų forma */
+#feedback { max-width: 38rem; display: grid; }
+#feedback label { font-weight: bold; margin-top: .8rem; }
+#feedback input, #board select { font: inherit; padding: .6rem; border: 1px solid #81978c; border-radius: 6px; background: white; }
+#feedback input[aria-invalid="true"] { border-color: #ab2929; }
+#feedback small { color: #962222; }
+#feedback button { margin-top: 1rem; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+#result { white-space: pre-line; overflow-wrap: anywhere; line-height: 1.7; margin-top: 1rem; }
+
 :root { --background-color:#f6faf8; --default-color:#243c32; --heading-color:#184634; --surface-color:white; --accent-color:#287453; --nav-hover-color:#89d9b7; }
 .header.light-background { --background-color:#163c30; }
 .header .navmenu a { font-size:15px; }

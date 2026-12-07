@@ -54,7 +54,18 @@
       </div>
   </header>
 
-  <main class="main"><section id="contact" class="section contact"><div class="container"><h2 class="lab-title">Kontaktai</h2><p>Dėl studijų projektų galima susisiekti per VILNIUS TECH Moodle.</p></div></section></main>
+  <main class="main"><section id="contact" class="section contact"><div class="container"><h2 class="lab-title">Kontaktai</h2><p>Užpildykite visus laukus. Kiekvieną klausimą įvertinkite nuo 1 iki 10.</p>
+    <form id="feedback" novalidate>
+    <label for="vardas">Vardas</label><input id="vardas" name="vardas" type="text" aria-describedby="vardas-error" required><small id="vardas-error" aria-live="polite"></small>
+    <label for="pavarde">Pavardė</label><input id="pavarde" name="pavarde" type="text" aria-describedby="pavarde-error" required><small id="pavarde-error" aria-live="polite"></small>
+    <label for="pastas">El. paštas</label><input id="pastas" name="pastas" type="email" aria-describedby="pastas-error" required><small id="pastas-error" aria-live="polite"></small>
+    <label for="telefonas">Telefono numeris</label><input id="telefonas" name="telefonas" type="tel" inputmode="numeric" placeholder="+370 6xx xxxxx" aria-describedby="telefonas-error" required><small id="telefonas-error" aria-live="polite"></small>
+    <label for="adresas">Adresas</label><input id="adresas" name="adresas" type="text" aria-describedby="adresas-error" required><small id="adresas-error" aria-live="polite"></small>
+    <label for="turinys">Ar aiškus turinys?</label><input id="turinys" name="turinys" type="number" min="1" max="10" step="1" aria-describedby="turinys-error" required><small id="turinys-error" aria-live="polite"></small>
+    <label for="dizainas">Kaip vertinate dizainą?</label><input id="dizainas" name="dizainas" type="number" min="1" max="10" step="1" aria-describedby="dizainas-error" required><small id="dizainas-error" aria-live="polite"></small>
+    <label for="patogumas">Ar patogu naršyti?</label><input id="patogumas" name="patogumas" type="number" min="1" max="10" step="1" aria-describedby="patogumas-error" required><small id="patogumas-error" aria-live="polite"></small>
+    <div><button id="send" disabled>Siųsti</button> <button type="reset">Išvalyti</button></div></form>
+    <div id="result" aria-live="polite"></div></div></section></main>
 
   <footer id="footer" class="footer">
 
@@ -94,6 +105,6 @@
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
 
-</body>
+<script src="assets/js/custom.js"></script></body>
 
 </html>
